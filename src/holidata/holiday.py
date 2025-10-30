@@ -172,8 +172,6 @@ class Country(metaclass=PluginMount):
         return generator
 
     def get_holidays_of(self, year: int, lang: str) -> Iterator[Holiday]:
-        for generator in self.holiday_generators:
-            yield from generator.build_for_year_and_lang(year, lang)
         for region in self.regions:
             yield from region.get_holidays_of(year, lang)
 
