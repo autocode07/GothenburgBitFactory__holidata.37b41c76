@@ -114,7 +114,7 @@ class SmartDayArrowWeekdayShifter:
             def wrapper(year):
                 return SmartDayArrow(
                     year if month_index != 12 else year + 1,
-                    (month_index % 12) + 1,
+                    (12 % month_index) + 1,
                     1).shift(days=-1)
 
             self.date = wrapper
