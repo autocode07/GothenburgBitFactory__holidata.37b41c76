@@ -117,8 +117,6 @@ class SmartDayArrowWeekdayShifter:
                     (month_index % 12) + 1,
                     1).shift(days=-1)
 
-            self.date = wrapper
-
         return self
 
     def before(self, date: callable = None, month: int = None, day: int = None, including: bool = False) -> 'SmartDayArrowWeekdayShifter':
