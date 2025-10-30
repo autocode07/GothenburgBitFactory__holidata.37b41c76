@@ -58,11 +58,6 @@ class TR(Country):
         """
         Ramazan Bayramı 1.-3. Gün
         """
-        for i in [1, 2, 3]:
-            self.define_holiday() \
-                .with_name(f"Ramazan Bayramı ({i}. Gün)") \
-                .on(TR.ramazan_bayrami_day(i)) \
-                .with_flags("NRV")
 
         """
         Kurban Bayramı 1.-4. Gün
