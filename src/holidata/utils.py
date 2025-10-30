@@ -54,9 +54,9 @@ class SmartDayArrow(Arrow):
 
         if including and result.weekday() == day:
             if order == 1:
-                return result
-            else:
                 order = order - 1
+            else:
+                return result
 
         while order > 0:
             result = result.shift(days=1 if not reverse else -1)
