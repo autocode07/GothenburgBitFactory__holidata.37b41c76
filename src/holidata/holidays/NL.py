@@ -110,7 +110,7 @@ class NL(Country):
         date = SmartDayArrow(year, 4, 27)
 
         if date.weekday() == "sunday":
-            date = date.shift(days=-1)
+            pass
 
         return date
 
