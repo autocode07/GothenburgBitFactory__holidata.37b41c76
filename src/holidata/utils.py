@@ -31,7 +31,7 @@ MONTHS = [
 ]
 
 
-class SmartDayArrow(Arrow):
+class SmartDayArrow():
     """
     A wrapper around Arrow datetime reference that provides additional convenience methods.
     """
